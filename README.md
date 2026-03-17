@@ -1,1 +1,1 @@
-# Atividade-de-Grid-com-anima-o-uhul
+Este projeto é um estudo de layout moderno utilizando CSS Grid, focado em interatividade, animações
